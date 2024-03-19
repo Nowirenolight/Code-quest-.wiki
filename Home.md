@@ -3,7 +3,7 @@ Welcome to the Code-quest- wiki!
 
 2) BUSINESS CORRESPONDENCE  
 
-3)MARKETING  E-MAIL 
+3) MARKETING  E-MAIL 
 
 4) NEWSLETTERS 
 
